@@ -1,0 +1,24 @@
+{
+    "name": "demo",
+    "title": "测试插件",
+    "intro": "这是一个测试插件！",
+    "author": "官方",
+    "home": "https:\/\/www.swiftadmin.net",
+    "version": "1.0.1",
+    "status": 1,
+    "extends": {
+        "title": "这里是扩展配置信"
+    },
+    "rewrite": {
+        "\/demo1": "demo\/demo",
+        "\/demo2": "index\/list",
+        "\/demo3": "index\/query"
+    },
+    "area": [
+        "600px",
+        "650px"
+    ],
+    "auto": true,
+    "config": 1,
+    "path": "\/Users\/cluo\/code\/php\/works\/zzzzzzz955\/mesh\/plugin\/demo\/"
+}
